@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-*
+.DS_Store
+.env
+.env.*
+*.log
+
+app/node_modules
+app/dist
+
+electron/dist
+electron/out
+
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat

@@ -1,0 +1,18 @@
+{
+  "name": "torch",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "app",
+    "electron"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "scripts": {
+    "dev": "npm --workspace app run dev",
+    "build": "npm --workspace app run build && npm --workspace electron run build",
+    "dev:electron": "concurrently -k -n UI,ELECTRON -c blue,white \"npm --workspace app run dev\" \"npm --workspace electron run dev\""
+  }
+}
+

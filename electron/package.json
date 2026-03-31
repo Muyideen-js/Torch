@@ -1,0 +1,14 @@
+{
+  "name": "torch-electron",
+  "private": true,
+  "version": "0.1.0",
+  "main": "main.cjs",
+  "scripts": {
+    "dev": "electron .",
+    "build": "echo \"(stub) add electron-builder later\""
+  },
+  "dependencies": {
+    "electron": "^38.0.0"
+  }
+}
+
